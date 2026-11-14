@@ -3,8 +3,8 @@
 ## 1. 任务范围与文件
 
 - **工作日期**：2026-11-06。
-- **输入 DOCX（只读）**：`C:/xjh/Daily/道/dao/中医私密直播讲稿整理与解析（2026年11月6日·肾精与肾气丸）.docx`
-- **全文提取输出**：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播/2026-11-06_肾精与肾气丸.txt`
+- **输入 DOCX（只读）**：`C:/xjh/Daily/道/dao/aozhouge/docx/2026-11-06_肾精与肾气丸_整理解析版.docx`
+- **全文提取输出**：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播与私密课/2026-11-06_肾精与肾气丸.txt`
 - **研究输出**：`C:/Users/EDY/.zcode/skills/aozhouge-skill/references/research/2026-11-06_live_1106_kidney.md`
 - **本清单**：`C:/Users/EDY/.zcode/skills/aozhouge-skill/references/research/2026-11-06_live_1106_kidney_manifest.md`
 - **未改动范围**：未修改原 DOCX，未修改 modules、guides、SKILL、glossary、README、CHANGELOG；脚本和临时文件未放入 dao。

@@ -10,7 +10,7 @@
 |---|---|
 | `C:/Users/EDY/.zcode/skills/aozhouge-skill/SKILL.md` | 增加两场讲稿来源、归属分层、原稿位置、日期与修订规则；更新术语总数和深读路径 |
 | `C:/Users/EDY/.zcode/skills/aozhouge-skill/glossary.md` | 新增 4 条 2026-11-04 直播整理稿术语；实际总数由 106 更新为 110 |
-| `C:/Users/EDY/.zcode/skills/aozhouge-skill/README.md` | 目录加入 `sources/直播/` 与 2 个提取 TXT；补充语料、归属和原 DOCX 未复制说明；公众号 35 个文件不变 |
+| `C:/Users/EDY/.zcode/skills/aozhouge-skill/README.md` | 目录加入 `sources/直播与私密课/` 与 2 个提取 TXT；补充语料、归属和原 DOCX 未复制说明；公众号 35 个文件不变 |
 | `C:/Users/EDY/.zcode/skills/aozhouge-skill/CHANGELOG.md` | 追加 `v2026.11.06-live-1104-1106`，记录来源、完整性、机制索引、敏感项、未解决项与待主审状态 |
 | `C:/Users/EDY/.zcode/skills/aozhouge-skill/references/research/2026-11-06_live_integration_shared.md` | 新建本报告 |
 
@@ -22,8 +22,8 @@
 
 ### 2.1 2026-11-04《特斯拉之喻与修仙游乐场》
 
-- 原 DOCX：`C:/xjh/Daily/道/dao/直播讲稿整理与解析（2026年11月4日·特斯拉之喻与修仙游乐场）.docx`。
-- 提取 TXT：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播/2026-11-04_特斯拉之喻与修仙游乐场.txt`。
+- 原 DOCX：`C:/xjh/Daily/道/dao/aozhouge/docx/2026-11-04_特斯拉之喻与修仙游乐场_整理解析版.docx`。
+- 提取 TXT：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播与私密课/2026-11-04_特斯拉之喻与修仙游乐场.txt`。
 - 日期：直播 2026-11-04；整理 2026-11-05；研究及共享整合 2026-11-06。
 - 原稿来源说明：直播录屏 AI 转写稿，无时间戳，未经讲者审定。
 - 完整性：DOCX 主文档 75 个段落、80 个 `w:t` 节点、6,341 个正文字符；TXT 75 个逻辑行、6,341 个可见字符，与主文档文字逐字一致。
@@ -33,8 +33,8 @@
 
 ### 2.2 2026-11-06 私密直播《肾精与肾气丸》
 
-- 原 DOCX：`C:/xjh/Daily/道/dao/中医私密直播讲稿整理与解析（2026年11月6日·肾精与肾气丸）.docx`。
-- 提取 TXT：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播/2026-11-06_肾精与肾气丸.txt`。
+- 原 DOCX：`C:/xjh/Daily/道/dao/aozhouge/docx/2026-11-06_肾精与肾气丸_整理解析版.docx`。
+- 提取 TXT：`C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播与私密课/2026-11-06_肾精与肾气丸.txt`。
 - 日期：直播、整理均为 2026-11-06；标称时段 00:03–02:18，未以音频独立核验。
 - 原稿来源说明：私密直播语音转写稿；本批按任务指定统一作为 AI 转写整理材料管理，但原文未另列转写引擎。
 - 完整性：DOCX 主文档 111 个非空段落、111 个 `w:t` 节点、7,978 个正文字符；TXT 111 个逻辑行、7,978 个可见字符，顺序拼接完全一致。
@@ -44,7 +44,7 @@
 
 ### 2.3 完整性结论的边界
 
-两份原 DOCX 留在 `C:/xjh/Daily/道/dao/`，未复制进 skill。本次复核所得原 DOCX 与 TXT 的哈希、字节数、逻辑行数和可见字符数均与两份 manifest 一致。完整性只表示 **DOCX 主文档可见文字提取完整**，不表示原始录屏、音频、AI 转写、互动发言或讲者措辞已经核验。
+两份原 DOCX 留在 `C:/xjh/Daily/道/dao/aozhouge/docx/`，未复制进 skill。本次复核所得原 DOCX 与 TXT 的哈希、字节数、逻辑行数和可见字符数均与两份 manifest 一致。完整性只表示 **DOCX 主文档可见文字提取完整**，不表示原始录屏、音频、AI 转写、互动发言或讲者措辞已经核验。
 
 对应底稿：
 
@@ -66,7 +66,7 @@
 ### 4.1 语料计数
 
 - 公众号仍为 **21 个根目录全文 TXT＋14 个付费文章 OCR TXT＝35 个全文／检索底稿文件**，本次未改动该总数。
-- `sources/直播/` 另列 **2 个讲稿提取文本**，不与公众号 35 个混算。
+- `sources/直播与私密课/` 另列 **2 个讲稿提取文本**，不与公众号 35 个混算。
 - 既有 **76 场直播、14 份付费 PDF、447 页、19 例播客／连线案例**等数字保留；付费原 PDF 与本次两份原 DOCX 均留在 dao，未复制。
 
 ### 4.2 术语实际计数

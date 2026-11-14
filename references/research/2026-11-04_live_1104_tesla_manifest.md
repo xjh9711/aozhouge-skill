@@ -8,7 +8,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 文件 | `C:/xjh/Daily/道/dao/直播讲稿整理与解析（2026年11月4日·特斯拉之喻与修仙游乐场）.docx` |
+| 文件 | `C:/xjh/Daily/道/dao/aozhouge/docx/2026-11-04_特斯拉之喻与修仙游乐场_整理解析版.docx` |
 | 文件大小 | 22,000 bytes |
 | 修改时间 | 2026-11-05 16:48:09 +0800 |
 | SHA-256 | `1cca34674cd0cda0bc72d4478146b137d1ac936176b64d568dc897ad0ae73478` |
@@ -18,7 +18,7 @@
 
 | 输出 | 绝对路径 | 说明 |
 |---|---|---|
-| 全文 TXT | `C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播/2026-11-04_特斯拉之喻与修仙游乐场.txt` | 因无 pandoc，使用指定 Python 回退；保留全部正文可见文字 |
+| 全文 TXT | `C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播与私密课/2026-11-04_特斯拉之喻与修仙游乐场.txt` | 因无 pandoc，使用指定 Python 回退；保留全部正文可见文字 |
 | 研究底稿 | `C:/Users/EDY/.zcode/skills/aozhouge-skill/references/research/2026-11-04_live_1104_tesla.md` | 含来源验收、归属、模型 HOW、16 项原子论断、新旧演化、敏感边界、建议位置和存疑项 |
 | 本 manifest | `C:/Users/EDY/.zcode/skills/aozhouge-skill/references/research/2026-11-04_live_1104_tesla_manifest.md` | 记录工具、输入输出、计数、归属、完整性与限制 |
 
@@ -31,7 +31,7 @@
 3. 提取脚本：`C:/Users/EDY/.zcode/tmp/aoz_scripts/docx_extract.py`。
 4. 实际提取形式：
 
-   `python -I "C:/Users/EDY/.zcode/tmp/aoz_scripts/docx_extract.py" "C:/xjh/Daily/道/dao/直播讲稿整理与解析（2026年11月4日·特斯拉之喻与修仙游乐场）.docx" "C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播/2026-11-04_特斯拉之喻与修仙游乐场.txt"`
+   `python -I "C:/Users/EDY/.zcode/tmp/aoz_scripts/docx_extract.py" "C:/xjh/Daily/道/dao/aozhouge/docx/2026-11-04_特斯拉之喻与修仙游乐场_整理解析版.docx" "C:/Users/EDY/.zcode/skills/aozhouge-skill/sources/直播与私密课/2026-11-04_特斯拉之喻与修仙游乐场.txt"`
 
 5. 完整性复核：另以隔离模式的 Python 标准库 `zipfile` 与 `xml.etree.ElementTree` 读取 `word/document.xml`，独立合并全部 `w:t` 节点后与 TXT 比较；没有依赖提取脚本自报字数作为唯一验收。
 
